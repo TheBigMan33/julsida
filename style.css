@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Mountains+of+Christmas:wght@400;700&display=swap");
+
+h1 {
+  display: flex;
+  justify-content: center;
+  font-family: Mountains of Christmas, cursive;
+  font-size: 75px;
+}
+body {
+  background-image: url(tree.jpg);
+  background-size: cover;
+}
+div {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  color: white;
+  gap: 100px;
+}
+img {
+  width: 30%;
+  position: relative;
+}
+.niko {
+  position: absolute;
+  bottom: 0%;
+  width: 500px;
+  left: 35%;
+}
+p {
+  font-family: Mountains of Christmas, cursive;
+  font-size: 25px;
+  color: white;
+  text-shadow: 4px 4px 8px black;
+  text-align: center;
+  max-height: 50px;
+  width: 700px;
+}
+footer {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  font-family: Mountains of Christmas, cursive;
+  font-size: 35px;
+  color: red;
+  bottom: 0;
+}
